@@ -1,0 +1,174 @@
+/* Resume Specific Styles built on top of style.css */
+
+.resume-wrapper {
+    padding: 120px 2rem 4rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.resume-container {
+    padding: 4rem;
+    border-radius: 24px;
+}
+
+.resume-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.resume-header h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    letter-spacing: -1px;
+}
+
+.contact-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+.contact-info a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: var(--accent-color);
+}
+
+.resume-divider {
+    border: none;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--surface-border), transparent);
+    margin: 3rem 0;
+}
+
+.resume-section {
+    margin-bottom: 3.5rem;
+}
+
+.resume-section h2 {
+    font-size: 1.2rem;
+    color: #FFFFFF;
+    letter-spacing: 2px;
+    border-bottom: 1px solid var(--surface-border);
+    padding-bottom: 0.8rem;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.resume-section p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+.resume-item {
+    margin-bottom: 2rem;
+}
+
+.resume-item:last-child {
+    margin-bottom: 0;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.8rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.item-header h3 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.item-header h3 strong {
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.item-header .date {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    font-family: var(--font-heading);
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+}
+
+.resume-section ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.resume-section ul li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.resume-section ul li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+    font-family: monospace;
+}
+
+.resume-section ul li strong {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.cert-id {
+    font-family: monospace;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.4);
+    display: block;
+    margin-top: 0.3rem;
+}
+
+.mt-2 {
+    margin-top: 1.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .resume-container {
+        padding: 2.5rem;
+    }
+
+    .item-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .contact-info {
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .resume-wrapper {
+        padding: 100px 1rem 2rem;
+    }
+
+    .resume-container {
+        padding: 1.5rem;
+    }
+
+    .resume-header h1 {
+        font-size: 2.2rem;
+    }
+}
